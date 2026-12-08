@@ -6,9 +6,9 @@
 YuYing — High school senior based in Taiwan, School Photography Head, indie software & AI engineer, NASA Challenge App Hackathon participant, AP CSA 5 scorer, and event/portrait photographer. Building local-first AI apps, browser-based 3D studio tools, and robotics projects.
 
 ## Featured Portfolio Projects
-- **miu-pocket** (https://github.com/clark970417-eng/miu-pocket): Local-first PWA for notes, tools & self-hosted AI.
-- **VocaLume** (https://github.com/clark970417-eng/VocaLume): Offline AI live captions & chat translator.
-- **lumen-stage** (https://github.com/clark970417-eng/lumen-stage): 3D virtual studio to test lighting & cameras.
+- **miu-pocket** (https://github.com/4yuying/miu-pocket): Local-first PWA for notes, tools & self-hosted AI.
+- **VocaLume** (https://github.com/4yuying/VocaLume): Offline AI live captions & chat translator.
+- **lumen-stage** (https://github.com/4yuying/lumen-stage): 3D virtual studio to test lighting & cameras.
 - **kano-record-shelf** (private): Touch-friendly 3D Kano album shelf & CD menu.
 
 ## Milestones
@@ -21,7 +21,7 @@ YuYing — High school senior based in Taiwan, School Photography Head, indie so
 - **2023.08**: Started Event & Portrait Photography.
 
 ## Links
-- GitHub: https://github.com/clark970417-eng
+- GitHub: https://github.com/4yuying
 - X: https://x.com/4yuying
 - Email: clark970417@gmail.com
 - Instagram: https://www.instagram.com/yin_0417.jpg/
